@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salary_Range__c</fullName>
+    <label>Salary Range</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>3–5 LPA</fullName>
+                <default>false</default>
+                <label>3–5 LPA</label>
+            </value>
+            <value>
+                <fullName>5–8 LPA</fullName>
+                <default>false</default>
+                <label>5–8 LPA</label>
+            </value>
+            <value>
+                <fullName>8–12 LPA</fullName>
+                <default>false</default>
+                <label>8–12 LPA</label>
+            </value>
+            <value>
+                <fullName>12–18 LPA</fullName>
+                <default>false</default>
+                <label>12–18 LPA</label>
+            </value>
+            <value>
+                <fullName>18–25 LPA</fullName>
+                <default>false</default>
+                <label>18–25 LPA</label>
+            </value>
+            <value>
+                <fullName>25+ LPA</fullName>
+                <default>false</default>
+                <label>25+ LPA</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
